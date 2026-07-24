@@ -633,7 +633,7 @@ body {
 }
 .activity-title {
   font-family: var(--font-serif);
-  font-size: 18px;
+  font-size: 20px;
   font-weight: 500;
   color: var(--primary);
   line-height: 1.3;
@@ -713,6 +713,7 @@ body {
   text-align: right;
   width: 60px;
 }
+.queries-table th.th-delta { width: 130px; }
 .queries-table td {
   padding: 14px 0;
   border-bottom: 1px solid var(--border);
@@ -734,8 +735,10 @@ body {
 }
 .queries-table .q-delta {
   text-align: right;
-  font-size: 12px;
+  font-size: 14px;
   font-weight: 500;
+  white-space: nowrap;
+  padding-left: 12px;
 }
 .q-delta--up   { color: #1F7A3A; }
 .q-delta--down { color: var(--danger); }
@@ -851,11 +854,12 @@ body {
   display: flex;
   align-items: center;
   gap: 8px;
-  font-size: 13px;
-  font-weight: 600;
+  font-size: 15px;
+  font-weight: 700;
   text-transform: none;
-  letter-spacing: 0.04em;
-  margin-bottom: 4px;
+  letter-spacing: 0.01em;
+  margin-bottom: 6px;
+  line-height: 1.3;
 }
 .problem-head--critical { color: var(--danger); }
 .problem-head--warning  { color: #A16207; }
@@ -984,8 +988,8 @@ body {
 }
 .plan-title {
   font-family: var(--font-serif);
-  font-size: 18px;
-  font-weight: 500;
+  font-size: 19px;
+  font-weight: 600;
   color: var(--primary);
   letter-spacing: 0.01em;
   line-height: 1.3;
