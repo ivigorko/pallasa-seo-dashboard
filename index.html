@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="SEO-дашборд PALLASA — бутик-отель в Ялте, 11 вилл / 102 номера. Аналитика от агентства Игорь SEO. Период: май — июль 2026." />
+  <title>PALLASA — SEO-отчёт · Игорь SEO</title>
+
+  <!-- Fonts: Cormorant Garamond (serif accents) + Open Sans (Pallasa brand) + JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600&family=Open+Sans:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CDN (MVP) -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    /* Tailwind theme: fonts + palette align with styles.css */
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'system-ui', 'sans-serif'],
+            mono: ['"Geist Mono"', 'ui-monospace', 'SFMono-Regular', 'Menlo', 'monospace']
+          },
+          colors: {
+            ink: '#0F172A',
+            brand: '#0EA5E9',
+            accent: '#14B8A6',
+            danger: '#EF4444',
+            warning: '#F59E0B',
+            surface: '#FFFFFF',
+            canvas: '#F8FAFC',
+            line: '#E2E8F0',
+            mute: '#64748B'
+          }
+        }
+      }
+    };
+  </script>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Geist+Mono:wght@400;500;600&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="bg-canvas text-ink antialiased font-sans">
+  <a class="skip-link" href="#kpi">Перейти к показателям</a>
+
+  <div class="dashboard mx-auto max-w-[1280px] px-4 sm:px-6 lg:px-8 py-6 lg:py-8">
+
+    <!-- ============== 1. HEADER ============== -->
+    <header class="header" role="banner">
+      <div class="header-row">
+        <div class="header-brand">
+          <h1 class="header-logo">PALLASA</h1>
+          <div class="header-subline">
+            <span class="header-tagline">бутик-отель в Ялте</span>
+            <span class="header-sep" aria-hidden="true">·</span>
+            <span class="header-meta-text">11 вилл · 102 номера</span>
+          </div>
+        </div>
+
+        <div class="header-right">
+          <p class="header-agency">СПИНОФФ</p>
+          <p class="header-agency-sub">Поисковое продвижение</p>
+        </div>
+      </div>
+
+      <div class="header-meta">
+        <span class="period-pill">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <rect x="3" y="4" width="18" height="18" rx="2"/>
+            <path d="M16 2v4M8 2v4M3 10h18"/>
+          </svg>
+          13–19 июля 2026 · vs 6–12 июля
+        </span>
+        <span class="updated-pill">
+          <span class="pulse-dot" aria-hidden="true"></span>
+          Обновлено: 20 июля 2026, 09:00
+        </span>
+      </div>
+    </header>
+
+    <!-- ============== 2. KPI TILES ============== -->
+    <section id="kpi" class="kpi-grid" aria-label="Ключевые показатели"></section>
+
+    <!-- ============== 2.5 CONVERSIONS ============== -->
+    <section id="conversions" class="conversions-grid mt-6" aria-label="Конверсии">
+      <div class="conversions-header">
+        <h2 class="card-title">Конверсии</h2>
+        <p class="card-sub">13–19 июля 2026 · vs 6–12 июля · цели Яндекс.Метрики (counter 96775673)</p>
+      </div>
+      <div id="conversionsGrid" class="conversions-cards"></div>
+    </section>
+
+    <!-- ============== 3. MAIN CHART ============== -->
+    <section class="card mt-6" aria-labelledby="main-chart-title">
+      <div class="card-header">
+        <div>
+          <h2 id="main-chart-title" class="card-title">Трафик и видимость — динамика</h2>
+          <p class="card-sub">13–19 июля 2026 · ежедневно · vs 6–12 июля</p>
+        </div>
+        <div class="chart-legend" aria-hidden="true">
+          <span class="lg-item"><i class="lg-swatch" style="background:#0EA5E9"></i>Орг. трафик</span>
+          <span class="lg-item"><i class="lg-swatch dashed" style="background:#14B8A6"></i>Видимость, %</span>
+        </div>
+      </div>
+      <div class="chart-wrap chart-wrap--main">
+        <canvas id="mainChart" aria-label="График трафика и видимости"></canvas>
+      </div>
+
+      <div class="mini-grid">
+        <div class="mini-chart">
+          <h3 class="mini-title">Источники трафика</h3>
+          <div class="chart-wrap chart-wrap--donut">
+            <canvas id="sourcesChart" aria-label="Донат: источники трафика"></canvas>
+          </div>
+        </div>
+        <div class="mini-chart">
+          <h3 class="mini-title">Динамика ТОП-10</h3>
+          <p class="mini-sub">Количество запросов в ТОП-10 по дням</p>
+          <div class="chart-wrap chart-wrap--area">
+            <canvas id="top10Chart" aria-label="График динамики ТОП-10"></canvas>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============== 4. ACTIVITIES ============== -->
+    <section class="card mt-6" aria-labelledby="activities-title">
+      <div class="card-header">
+        <div>
+          <h2 id="activities-title" class="card-title">Активности за период</h2>
+          <p class="card-sub">Что делали для роста проекта · 13–19 июля 2026</p>
+        </div>
+        <div class="cat-legend" aria-hidden="true">
+          <span class="cat cat--content">Контент</span>
+          <span class="cat cat--tech">Техника</span>
+          <span class="cat cat--links">Ссылки</span>
+          <span class="cat cat--analytics">Аналитика</span>
+        </div>
+      </div>
+      <ol id="activitiesList" class="activities-list"></ol>
+    </section>
+
+    <!-- ============== 5. BREAKDOWN ============== -->
+    <section class="breakdown-grid mt-6" aria-label="Детализация">
+      <div class="card">
+        <div class="card-header">
+          <div>
+            <h2 class="card-title">Топ-запросы</h2>
+            <p class="card-sub">По позиции и динамике за период</p>
+          </div>
+        </div>
+        <div class="table-wrap">
+          <table class="queries-table" id="queriesTable">
+            <thead>
+              <tr>
+                <th class="th-q">Запрос</th>
+                <th class="th-pos">Поз.</th>
+                <th class="th-delta">Δ</th>
+              </tr>
+            </thead>
+            <tbody><!-- rendered by app.js --></tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-header">
+          <div>
+            <h2 class="card-title">Топ-страницы сайта</h2>
+            <p class="card-sub">Лидеры по органическому трафику</p>
+          </div>
+        </div>
+        <ul id="contentList" class="content-list"></ul>
+      </div>
+    </section>
+
+    <!-- ============== 6. PROBLEMS & RECOMMENDATIONS ============== -->
+    <section class="mt-6" aria-labelledby="problems-title">
+      <h2 id="problems-title" class="sr-only">Проблемы и рекомендации</h2>
+      <div id="problemsGrid" class="problems-grid"></div>
+    </section>
+
+    <!-- ============== 7. PLAN + FOOTER ============== -->
+    <section class="card mt-6" aria-labelledby="plan-title">
+      <div class="card-header">
+        <div>
+          <h2 id="plan-title" class="card-title">План на следующий период</h2>
+          <p class="card-sub">Август — сентябрь 2026</p>
+        </div>
+      </div>
+      <ol id="planList" class="plan-list"></ol>
+    </section>
+
+    <footer class="dashboard-footer mt-8" role="contentinfo">
+      <div class="footer-row">
+        <div>
+          <p class="footer-name">Ваш проект менеджер Дарья</p>
+          <p class="footer-tag">СПИНОФФ - Поисковое продвижение</p>
+        </div>
+        <div class="footer-contacts">
+          <a class="contact-link" href="#" aria-label="Telegram">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M9.78 18.65l.28-4.23 7.68-6.92c.34-.31-.07-.46-.52-.19L7.74 13.24 3.64 11.95c-.88-.25-.89-.86.2-1.3l15.97-6.16c.73-.33 1.43.18 1.15 1.3l-2.72 12.81c-.19.91-.74 1.13-1.5.71L12.6 16.3l-1.99 1.93c-.23.23-.42.42-.83.42z"/>
+            </svg>
+            <span class="font-mono">@spinoff_seo</span>
+          </a>
+          <a class="contact-link" href="mailto:hello@spinoff.example" aria-label="Email">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+              <path d="m22 6-10 7L2 6"/>
+            </svg>
+            <span class="font-mono">hello@spinoff.example</span>
+          </a>
+        </div>
+      </div>
+      <p class="footer-meta">
+        Дашборд обновляется еженедельно по понедельникам. Данные из Яндекс.Метрики (counter 96775673) и Топвизора. Период: 13–19 июля 2026 в сравнении с 6–12 июля.
+      </p>
+    </footer>
+  </div>
+
+  <!-- Chart.js -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.4/dist/chart.umd.min.js"></script>
+  <!-- App -->
+  <script src="app.js"></script>
+</body>
+</html>
