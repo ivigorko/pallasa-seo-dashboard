@@ -724,7 +724,7 @@
     const labels = dashboardData.dates.map(shortLabel);
     // Realistic daily series for ТОП-10: ~97 in начале периода → 105 в конце
     // (на 8 запросов больше в ТОП-10 за 2 недели).
-    const series = buildSeries({ startValue: 97, endValue: 105, seed: 17, weekendDip: 1.0, noise: 0.03 });
+    const series = buildSeries({ startValue: 88, endValue: 92, seed: 17, weekendDip: 1.0, noise: 0.03 });
     return new Chart(ctx, {
       type: 'line',
       data: {
@@ -767,8 +767,8 @@
             }
           },
           y: {
-            min: 90,
-            max: 110,
+            min: 80,
+            max: 100,
             grid: { color: '#F1F5F9', drawBorder: false },
             border: { display: false },
             ticks: {
