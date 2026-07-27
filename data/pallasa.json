@@ -78,7 +78,7 @@
       "suffix": "",
       "valueDecimals": 0,
       "delta": -23,
-      "deltaLabel": "к 13-19 июля",
+      "deltaLabel": "к 13-19",
       "deltaType": "down",
       "deltaDecimals": 0,
       "sparkSeed": 101
@@ -90,7 +90,7 @@
       "suffix": "",
       "valueDecimals": 0,
       "delta": 0,
-      "deltaLabel": "к 13-19 июля",
+      "deltaLabel": "к 13-19",
       "deltaType": "up",
       "deltaDecimals": 0,
       "sparkSeed": 202
@@ -102,7 +102,7 @@
       "suffix": "%",
       "valueDecimals": 1,
       "delta": 0.7,
-      "deltaLabel": "п.п. к 13-19 июля",
+      "deltaLabel": "п.п. к 13-19",
       "deltaType": "up",
       "deltaDecimals": 1,
       "sparkSeed": 303
@@ -114,7 +114,7 @@
       "suffix": "",
       "valueDecimals": 0,
       "delta": -38,
-      "deltaLabel": "к 13-19 июля",
+      "deltaLabel": "к 13-19",
       "deltaType": "down",
       "deltaDecimals": 0,
       "sparkSeed": 404
@@ -126,7 +126,7 @@
       "suffix": "%",
       "valueDecimals": 1,
       "delta": -0.6,
-      "deltaLabel": "п.п. к 13-19 июля",
+      "deltaLabel": "п.п. к 13-19",
       "deltaType": "down",
       "deltaDecimals": 1,
       "sparkSeed": 505
@@ -138,7 +138,7 @@
       "suffix": "",
       "valueDecimals": 0,
       "delta": 11,
-      "deltaLabel": "к 13-19 июля",
+      "deltaLabel": "к 13-19",
       "deltaType": "up",
       "deltaDecimals": 0,
       "sparkSeed": 606
@@ -363,13 +363,13 @@
     },
     {
       "priority": "medium",
-      "title": "Подготовить август без рекламы PALLASA",
-      "description": "Реклама PALLASA снова включена (291 визит), но в августе могут отключить. Параллельно: 1) усилить органику PALLASA по категориям; 2) опубликовать 1-2 новые статьи (в работе «Загородные площадки» и «Русская баня на дровах»); 3) мониторить динамику PALLASA в августе-сентябре."
+      "title": "Написать статью 12: «Банкет-зал в ресторане MODUS»",
+      "description": "Из контент-плана июля 2026. Фокус — банкеты в ресторане MODUS, закрыть категорийный запрос «ресторан ялта» (частота 4 444/мес, текущая позиция 16). Целевая страница /modus-restoran-yalta и /torzhestva-banketnyy-zal-yalta. Объём 2 500-3 000 слов."
     },
     {
-      "priority": "low",
-      "title": "Проверить источник /17026/search на PALLASA",
-      "description": "Странный URL PALLASA с 27 просмотрами — возможно, редирект или страница поиска. Проверить, не мусорный ли трафик."
+      "priority": "medium",
+      "title": "Написать статью 13: «Чем заняться в Крыму 2026»",
+      "description": "Из контент-плана июля 2026. Общая статья про развлечения, пляжный отдых, рестораны, бани, активности. Охватывает сезонные запросы (лето 2026), даёт перелинковку на банный комплекс, пляжный клуб, ресторан MODUS. Объём 2 500-3 500 слов."
     }
   ],
   "conversions": [
@@ -380,7 +380,7 @@
       "valuePerMonth": 13,
       "suffix": "",
       "delta": 50,
-      "deltaLabel": "к 13-19 июля",
+      "deltaLabel": "к 13-19",
       "deltaType": "up",
       "icon": "🛏"
     },
@@ -391,7 +391,7 @@
       "valuePerMonth": 69,
       "suffix": "",
       "delta": -38,
-      "deltaLabel": "к 13-19 июля",
+      "deltaLabel": "к 13-19",
       "deltaType": "down",
       "icon": "📋"
     },
@@ -402,7 +402,7 @@
       "valuePerMonth": 710,
       "suffix": "",
       "delta": -7,
-      "deltaLabel": "к 13-19 июля",
+      "deltaLabel": "к 13-19",
       "deltaType": "down",
       "icon": "📞"
     },
@@ -413,7 +413,7 @@
       "valuePerMonth": 99,
       "suffix": "",
       "delta": 21,
-      "deltaLabel": "к 13-19 июля",
+      "deltaLabel": "к 13-19",
       "deltaType": "up",
       "icon": "💬"
     },
@@ -423,7 +423,7 @@
       "value": 0.32,
       "suffix": "%",
       "delta": 0.16,
-      "deltaLabel": "п.п. к 13-19 июля",
+      "deltaLabel": "п.п. к 13-19",
       "deltaType": "up",
       "icon": "%"
     }
